@@ -1,0 +1,2214 @@
+
+
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for the Network Analysis Tool (NAT), a transit network analysis application.">
+      
+      
+      
+        <link rel="canonical" href="https://www.example.com/user-guide/filters/">
+      
+      
+      
+      
+        <link rel="prev" href="../building-a-query/">
+      
+      
+        <link rel="next" href="../reports/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.4">
+    
+    
+      
+        <title>Filters - Network Analysis Tool</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.5cb9f1ba.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Network Analysis Tool" class="md-header__button md-logo" aria-label="Network Analysis Tool" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Network Analysis Tool
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Filters
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun-moon" viewBox="0 0 24 24"><path d="M12 2v2M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715M16 12a4 4 0 0 0-4-4M19 5l-1.256 1.256M20 12h2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../.." class="md-tabs__link">
+          
+  
+  Home
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  User Manual
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../technical/" class="md-tabs__link">
+          
+  
+  Technical Guide
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Network Analysis Tool" class="md-nav__button md-logo" aria-label="Network Analysis Tool" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Network Analysis Tool
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../.." class="md-nav__link ">
+              
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-bus" viewBox="0 0 24 24"><path d="M8 6v6M15 6v6M2 12h19.6M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2s-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"/><circle cx="7" cy="18" r="2"/><path d="M9 18h5"/><circle cx="16" cy="18" r="2"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Home
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_1" id="__nav_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Home
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  About NAT
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/background/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5M12 7v5l4 2"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Project background
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/license/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-scale" viewBox="0 0 24 24"><path d="M12 3v18M19 8l3 8a5 5 0 0 1-6 0zV7"/><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1M5 8l3 8a5 5 0 0 1-6 0zV7M7 21h10"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  License
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  User Manual
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  User Manual
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../account/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-user-plus" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Creating an account
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../site-overview/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-layout-dashboard" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  App overview
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../building-a-query/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Building a query
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-list-filter" viewBox="0 0 24 24"><path d="M2 5h20M6 12h12M9 19h6"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Filters
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-list-filter" viewBox="0 0 24 24"><path d="M2 5h20M6 12h12M9 19h6"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Filters
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#timeframes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Timeframes
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#modes-agencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Modes &amp; Agencies
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Modes &amp; Agencies">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#service-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Service types
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fixed-route-modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fixed-route modes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#agencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Agencies
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fixed-route-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fixed-Route Services
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fixed-Route Services">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#route-frequency" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Route frequency
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stop-visits" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Stop visits
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stop-statistical-radius-and-buffer-layer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Stop statistical radius and buffer layer
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stop-clustering" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Stop clustering
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#color-coding" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Color coding
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flex-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Flex Services
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Flex Services">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#advance-notice" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Advance notice
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pick-up-and-drop-off-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Pick up and drop off options
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rider-eligibility" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Rider eligibility
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#color-coding-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Color coding options
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fares" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fares
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fares">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fare-category" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fare category
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fare-amount" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fare amount
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#map-display" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Map Display
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Map Display">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#base-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Base map
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#aggregation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Aggregation
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#clipping-mode" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Clipping mode
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#aggregate-by" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Aggregate by
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#shade-map-by" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Shade map by
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#shade-as-density" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Shade as density
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#only-show-geographies-with-stops" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Only show geographies with stops
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#overlay" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Overlay
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#display-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Display Options
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Settings
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reports/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-table" viewBox="0 0 24 24"><path d="M12 3v18"/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18M3 15h18"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Reports
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analysis/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-route" viewBox="0 0 24 24"><path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15"/><circle cx="18" cy="19" r="3"/><circle cx="6" cy="5" r="3"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Analysis
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../additional-tools/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Additional Tools
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../calculations/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-calculator" viewBox="0 0 24 24"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M8 6h8M16 14v4M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  How NAT calculates results
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../exporting/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-download" viewBox="0 0 24 24"><path d="M12 15V3M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Exporting data
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../support/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-life-buoy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24M14.83 9.17l4.24-4.24M14.83 14.83l4.24 4.24M9.17 14.83l-4.24 4.24"/><circle cx="12" cy="12" r="4"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Help and feature requests
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../technical/" class="md-nav__link ">
+              
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Technical Guide
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Technical Guide
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../technical/architecture/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-blocks" viewBox="0 0 24 24"><path d="M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2"/><rect width="8" height="8" x="14" y="2" rx="1"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Architecture
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../technical/production/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><path d="M6 6h.01M6 18h.01"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Running in production
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../technical/dev-environment/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-terminal" viewBox="0 0 24 24"><path d="M12 19h8M4 17l6-6-6-6"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Dev environment
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../technical/forking/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-git-fork" viewBox="0 0 24 24"><circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9M12 12v3"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Forking and customizing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../technical/contributing/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-git-pull-request" viewBox="0 0 24 24"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7M6 9v12"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Contributing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#timeframes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Timeframes
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#modes-agencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Modes &amp; Agencies
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Modes &amp; Agencies">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#service-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Service types
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fixed-route-modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fixed-route modes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#agencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Agencies
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fixed-route-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fixed-Route Services
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fixed-Route Services">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#route-frequency" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Route frequency
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stop-visits" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Stop visits
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stop-statistical-radius-and-buffer-layer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Stop statistical radius and buffer layer
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stop-clustering" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Stop clustering
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#color-coding" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Color coding
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flex-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Flex Services
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Flex Services">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#advance-notice" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Advance notice
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pick-up-and-drop-off-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Pick up and drop off options
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rider-eligibility" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Rider eligibility
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#color-coding-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Color coding options
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fares" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fares
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fares">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fare-category" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fare category
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fare-amount" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fare amount
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#map-display" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Map Display
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Map Display">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#base-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Base map
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#aggregation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Aggregation
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#clipping-mode" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Clipping mode
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#aggregate-by" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Aggregate by
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#shade-map-by" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Shade map by
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#shade-as-density" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Shade as density
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#only-show-geographies-with-stops" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Only show geographies with stops
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#overlay" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Overlay
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#display-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Display Options
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Settings
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="filters">Filters<a class="headerlink" href="#filters" title="Permanent link">&para;</a></h1>
+<p>Once the initial query parameters are set the user can run the query. The results will show on the map and the user can then alter the available filters. </p>
+<p><img alt="Map results after a query is run" src="../../assets/images/user-guide/11.png" /></p>
+<p>The legend in the bottom right corner of the map explains the data already shown. The dots and lines represent stops and routes while the colors show the transit mode. </p>
+<p>Users can access the filter by clicking on the funnel icon in the left side menu. </p>
+<p><img alt="Filters funnel icon in the left sidebar" src="../../assets/images/user-guide/12.png" /></p>
+<h2 id="timeframes">Timeframes<a class="headerlink" href="#timeframes" title="Permanent link">&para;</a></h2>
+<p><img alt="Timeframes filter panel" src="../../assets/images/user-guide/13.png" /></p>
+<p>By default, NAT shows all days and hours. Select the days of the week and, if desired, a time range to focus on when service operates.</p>
+<p>For example, to look at weekday evening service, select the weekdays and set an evening time range. The map will show routes that operate at any of the selected times. Switch the day matching option to <strong>All</strong> to require routes to operate on all selected days instead of any selected day.</p>
+<p><img alt="Weekday and evening time selections" src="../../assets/images/user-guide/14.png" /></p>
+<h2 id="modes-agencies">Modes &amp; Agencies<a class="headerlink" href="#modes-agencies" title="Permanent link">&para;</a></h2>
+<p>Choose which service types, modes, and agencies to include. NAT defaults to not showing flex services.</p>
+<p><img alt="Modes and agencies filter panel" src="../../assets/images/user-guide/15.png" /></p>
+<h3 id="service-types">Service types<a class="headerlink" href="#service-types" title="Permanent link">&para;</a></h3>
+<p>By default, NAT does not display flexible transit services described by GTFS-Flex. These services can be displayed by checking the box next to <strong>Flex</strong> in the <strong>Service Types</strong> section:</p>
+<p><img alt="Fixed-route and flex service type options" src="../../assets/images/user-guide/16.png" /></p>
+<p>The user can select Fixed-Route or Flex or both to display. </p>
+<h3 id="fixed-route-modes">Fixed-route modes<a class="headerlink" href="#fixed-route-modes" title="Permanent link">&para;</a></h3>
+<p>If the user has Fixed-Route selected, they can also select or deselect specified fixed-route modes. Options include light rail, subway, intercity rail, bus or ferry. The user can select any combination of these service modes.</p>
+<p><img alt="Fixed-route mode selections" src="../../assets/images/user-guide/17.png" /></p>
+<h3 id="agencies">Agencies<a class="headerlink" href="#agencies" title="Permanent link">&para;</a></h3>
+<p>NAT defaults to showing all agencies that meet the previously set filters. Users can deselect agencies from the list as desired and also search for agencies in the search bar. </p>
+<p><img alt="Agency filter list" src="../../assets/images/user-guide/18.png" /></p>
+<h2 id="fixed-route-services">Fixed-Route Services<a class="headerlink" href="#fixed-route-services" title="Permanent link">&para;</a></h2>
+<p>This tab is available when fixed-route services are selected.</p>
+<p><img alt="Fixed-route services filter panel" src="../../assets/images/user-guide/19.png" /></p>
+<h3 id="route-frequency">Route frequency<a class="headerlink" href="#route-frequency" title="Permanent link">&para;</a></h3>
+<p>Under route frequency the user can opt to filter by how frequently a route operates. The top filter will display routes with a frequency equal to or less than the number provided. The second line will show routes with a frequency greater than the number provided. It is possible for the user to fill in both lines. Learn more about <a href="../calculations/">how NAT calculates frequency</a>.</p>
+<h3 id="stop-visits">Stop visits<a class="headerlink" href="#stop-visits" title="Permanent link">&para;</a></h3>
+<p>Under stop visits the user can filter by stop visits. Stop visits are calculated as the number of visits to a stop by any route across the days and times currently selected in the filters. The top filter will display stops with visits equal to or less than the number provided. The second line will show stops with visits greater than the number provided. It is possible for the user to fill in both lines. Routes will continue to appear on the map if one or more of their stops meet the filter requirements. </p>
+<h3 id="stop-statistical-radius-and-buffer-layer">Stop statistical radius and buffer layer<a class="headerlink" href="#stop-statistical-radius-and-buffer-layer" title="Permanent link">&para;</a></h3>
+<p>The stop statistical radius controls how far around stops NAT measures census demographics. It is used in the Stops, Routes, Agencies, and Aggregation tables. Set it to <code>0</code> to disable the buffer calculations. The default is <strong>402 m</strong> (about ¼ mile); the control accepts values up to <strong>1,600 m</strong>.</p>
+<p>When the radius is greater than zero, choose the <strong>Buffer layer</strong> used for buffer intersections. Tracts are the default; block groups are also available where loaded and can provide finer apportionment. Changing the buffer layer triggers a buffer-only refetch without rerunning the whole scenario.</p>
+<h3 id="stop-clustering">Stop clustering<a class="headerlink" href="#stop-clustering" title="Permanent link">&para;</a></h3>
+<p>Select <strong>Cluster nearby stops across agencies</strong> to find nearby stops served by different agencies—potential transfer hubs. <strong>Max distance</strong> is the largest distance between stops in a cluster, in meters.</p>
+<p>You can optionally select <strong>Filter by transfer time</strong> and set a maximum transfer time. A stop must have a departure within that many minutes of a departure at another stop in the cluster. Transfer-time filtering is available after departures have loaded.</p>
+<h3 id="color-coding">Color coding<a class="headerlink" href="#color-coding" title="Permanent link">&para;</a></h3>
+<p>By default, the colors on the map correspond to the transit mode. This can be modified within this filter so that the colors instead represent the agency, route frequency, or stop visits. When the colors are updated, the legend will also automatically update to show what each color means. </p>
+<h2 id="flex-services">Flex Services<a class="headerlink" href="#flex-services" title="Permanent link">&para;</a></h2>
+<p>This tab is available when Flex services are selected. Many agencies do not publish GTFS-Flex data, and available data may be incomplete. Contact the agency for questions about data completeness.</p>
+<p><img alt="Flex service filter options" src="../../assets/images/user-guide/20.png" /></p>
+<h3 id="advance-notice">Advance notice<a class="headerlink" href="#advance-notice" title="Permanent link">&para;</a></h3>
+<p>Filter services by how much notice riders must give in order to schedule a ride.</p>
+<ul>
+<li><strong>On-Demand</strong>: the rider can schedule with no prior notice</li>
+<li><strong>Same day</strong>: The rider can schedule within 24 hours</li>
+<li><strong>More than 24 hours</strong>: The rider must must schedule a trip more than a day in advance</li>
+</ul>
+<h3 id="pick-up-and-drop-off-options">Pick up and drop off options<a class="headerlink" href="#pick-up-and-drop-off-options" title="Permanent link">&para;</a></h3>
+<p>Next the user can filter by whether a service picks up, drops off, or does both within the selected geographic area. </p>
+<h3 id="rider-eligibility">Rider eligibility<a class="headerlink" href="#rider-eligibility" title="Permanent link">&para;</a></h3>
+<p>The next section allows the user to filter based on rider eligibility restrictions for flex services. At this time, NAT can only display whether eligibility restrictions exist or not. The GTFS-Flex spec currently does not make it possible to detail what the eligibility restrictions are.</p>
+<h3 id="color-coding-options">Color coding options<a class="headerlink" href="#color-coding-options" title="Permanent link">&para;</a></h3>
+<p>By default, flex services are color coded by agency. Users can change this to color code by advanced notice requirements instead. This will update the map and the legend. </p>
+<h2 id="fares">Fares<a class="headerlink" href="#fares" title="Permanent link">&para;</a></h2>
+<p>Filter by fare category and amount. Fare information is available only when an agency publishes GTFS Fares data.</p>
+<p><img alt="Fares filter panel" src="../../assets/images/user-guide/21.png" /></p>
+<h3 id="fare-category">Fare category<a class="headerlink" href="#fare-category" title="Permanent link">&para;</a></h3>
+<p>Under <strong>Fare Category</strong> the user can select free, sometimes paid, always paid, and/or unknown. This will filter the data shown on the map by their standard single-ride fare: the feed's default rider category in GTFS Fares v2, or the published fare in Fares v1. Many agencies do not publish GTFS fares data and will show only if <strong>unknown</strong> is selected.</p>
+<h3 id="fare-amount">Fare amount<a class="headerlink" href="#fare-amount" title="Permanent link">&para;</a></h3>
+<p>Next the user can filter based on fare amount. This section only impacts routes where GTFS Fares data is available and will keep routes displayed that meet the fare amount input by the users. Users can filter by a maximum or minimum fare. </p>
+<h2 id="map-display">Map Display<a class="headerlink" href="#map-display" title="Permanent link">&para;</a></h2>
+<p>The <strong>Map Display</strong> panel changes the visual presentation and census/aggregation overlays in the Map view.</p>
+<p><img alt="Map Display settings panel" src="../../assets/images/user-guide/22.png" /></p>
+<h3 id="base-map">Base map<a class="headerlink" href="#base-map" title="Permanent link">&para;</a></h3>
+<p>The only available option is <strong>Streets</strong>, which uses Protomaps vector tiles with a customized version of the “light” view and OpenStreetMap as the geographic source. Satellite imagery may be added later.</p>
+<h3 id="aggregation">Aggregation<a class="headerlink" href="#aggregation" title="Permanent link">&para;</a></h3>
+<p>Select <strong>Show Agg. Areas</strong> to display the selected aggregation areas on the map. This also adds the <strong>Shade map by</strong> selection to the legend. The checkbox must be on for the aggregation overlay to appear.</p>
+<h3 id="clipping-mode">Clipping mode<a class="headerlink" href="#clipping-mode" title="Permanent link">&para;</a></h3>
+<p>Clipping mode controls which portion of each census geography is measured and drawn. Clipped modes scale Census demographic values according to the portion included. The default is <strong>Query area + stop buffers</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>What it includes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>None (full geographies)</strong></td>
+<td>The complete census geographies, including areas outside the query area. Only geographies that intersect the query area are included.</td>
+</tr>
+<tr>
+<td><strong>Query area</strong></td>
+<td>Only the portion of each geography inside the current query area.</td>
+</tr>
+<tr>
+<td><strong>Query area + stop buffers</strong></td>
+<td>The portion inside both the query area and the configured stop statistical radius. Areas outside the selected buffers are not shaded.</td>
+</tr>
+<tr>
+<td><strong>Areas outside stop buffers</strong></td>
+<td>The portion inside the query area but outside every stop buffer. This can show Census statistics for areas not reached by transit.</td>
+</tr>
+</tbody>
+</table>
+<p>Changing the aggregate geography or stop radius recomputes data automatically.</p>
+<h3 id="aggregate-by">Aggregate by<a class="headerlink" href="#aggregate-by" title="Permanent link">&para;</a></h3>
+<p>Choose the Census geographic level used to group stop visits and demographic results. With <strong>Show Agg. Areas</strong> enabled, these geographies are also shown and shaded on the map. Available levels come from the TIGER dataset selected under <strong>Query → Advanced Settings</strong>, and not all levels are available for every query.</p>
+<p>The default is <strong>Census Tract</strong>. When a stop buffer radius is set, some layers, such as Places, are disabled. Set the radius to <code>0</code> to disable buffer calculations and make more aggregation options available.</p>
+<h3 id="shade-map-by">Shade map by<a class="headerlink" href="#shade-map-by" title="Permanent link">&para;</a></h3>
+<p>Choose the statistic used to color the census choropleth. Options include stop-derived statistics—<strong>Total stop visits</strong> and <strong>Number of stops</strong>—and Census-derived statistics such as population, public transit commuters, household characteristics, and age or disability counts.</p>
+<p>Color ranges are calculated by quantiles from the included data. The legend shows the ranges when <strong>Show Agg. Areas</strong> is on.</p>
+<h3 id="shade-as-density">Shade as density<a class="headerlink" href="#shade-as-density" title="Permanent link">&para;</a></h3>
+<p>For eligible additive counts, such as population, select <strong>Shade as density</strong> to shade by counts per unit of area instead of raw counts. The option is unavailable for statistics where density is not meaningful, such as percentages and stop counts.</p>
+<h3 id="only-show-geographies-with-stops">Only show geographies with stops<a class="headerlink" href="#only-show-geographies-with-stops" title="Permanent link">&para;</a></h3>
+<p>Select this option to exclude Census geographies that have no transit stops matching the current filters in the query area.</p>
+<h2 id="overlay">Overlay<a class="headerlink" href="#overlay" title="Permanent link">&para;</a></h2>
+<p><strong>Show geographic filters</strong> displays the bounding-box or query-boundary outline on the map. It is on by default.</p>
+<h2 id="display-options">Display Options<a class="headerlink" href="#display-options" title="Permanent link">&para;</a></h2>
+<p><strong>Show filtered routes/stops</strong> is on by default. It shows routes and stops that satisfy all filters as well as those that do not. Nonmatching features are visually smaller, thinner, or otherwise de-emphasized, so you can see which services were excluded.</p>
+<p>Turn it off to hide routes, stops, agencies, clusters, and flex areas that do not satisfy the active filters.</p>
+<h2 id="settings">Settings<a class="headerlink" href="#settings" title="Permanent link">&para;</a></h2>
+<p>Under <strong>Settings</strong>, change the units of measurement between US and metric.</p>
+<p><img alt="Measurement unit settings" src="../../assets/images/user-guide/23.png" /></p>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../building-a-query/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Building a query">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Building a query
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../reports/" class="md-footer__link md-footer__link--next" aria-label="Next: Reports">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Reports
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["announce.dismiss","content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.footer","navigation.indexes","navigation.instant","navigation.instant.prefetch","navigation.path","navigation.sections","navigation.tabs","navigation.top","navigation.tracking","search.highlight"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.ef37db6d.min.js"></script>
+      
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

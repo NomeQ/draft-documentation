@@ -6,10 +6,6 @@ icon: lucide/bus
 
 The Network Analysis Tool (NAT) helps planners and researchers explore transit service in Washington, Oregon, and California. It brings transit and census data together in maps, tables, and reports for network planning and analysis.
 
-!!! warning "Work in progress"
-
-    This documentation is an incomplete draft. Sections marked with `[insert ...]` still need content.
-
 ## Explore transit service
 
 Start by choosing a date range and geographic area, then explore the resulting transit data. The [User Manual](user-guide/index.md) explains how to create an account, build a query, and work with results.

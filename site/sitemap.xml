@@ -37,6 +37,12 @@
         <loc>https://www.example.com/user-guide/account/</loc>
       </url>
       <url>
+        <loc>https://www.example.com/user-guide/additional-tools/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/user-guide/analysis/</loc>
+      </url>
+      <url>
         <loc>https://www.example.com/user-guide/building-a-query/</loc>
       </url>
       <url>
@@ -44,6 +50,12 @@
       </url>
       <url>
         <loc>https://www.example.com/user-guide/exporting/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/user-guide/filters/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/user-guide/reports/</loc>
       </url>
       <url>
         <loc>https://www.example.com/user-guide/site-overview/</loc>

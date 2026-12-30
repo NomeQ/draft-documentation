@@ -4,20 +4,12 @@ icon: lucide/book-open
 
 # User Manual
 
-The User Manual covers all the basic functionality of NAT: creating an account, building queries, applying filters, understanding the data, and exporting reports.
-
-!!! info "Account Requirements"
-
-    Using NAT requires a Transitland account. [include requirements for signing up]
-
 ## Get started
 
 1. [Create a Transitland account](account.md) and log in to NAT.
 2. Select **Start Building a Query** on the homepage.
 3. Choose a date range and geographic area. See [Building a query](building-a-query.md) for the available options.
 4. Explore the results in maps, tables, and reports.
-
-[insert screenshot: a completed query]
 
 ## Summary of functionality
 
