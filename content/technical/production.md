@@ -6,7 +6,7 @@ icon: lucide/server
 
 ## Where it runs today
 
-- TODO: Details of prod and staging server setup that is useful to know
+- TODO: Details of prod and staging server setup that is useful to know @ian
 
 ## External services
 
