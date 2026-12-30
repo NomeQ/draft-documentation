@@ -1,69 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
       <url>
-        <loc>https://www.example.com/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/about/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/about/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/about/background/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/about/background/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/about/license/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/about/license/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/technical/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/technical/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/technical/architecture/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/technical/architecture/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/technical/contributing/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/technical/contributing/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/technical/dev-environment/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/technical/dev-environment/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/technical/forking/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/technical/forking/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/technical/production/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/technical/production/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/user-guide/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/user-guide/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/user-guide/account/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/user-guide/account/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/user-guide/additional-tools/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/user-guide/additional-tools/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/user-guide/analysis/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/user-guide/analysis/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/user-guide/building-a-query/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/user-guide/building-a-query/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/user-guide/calculations/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/user-guide/calculations/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/user-guide/exporting/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/user-guide/exporting/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/user-guide/filters/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/user-guide/filters/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/user-guide/reports/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/user-guide/reports/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/user-guide/site-overview/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/user-guide/site-overview/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/user-guide/support/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/user-guide/support/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/user-guide/workflows/</loc>
+        <loc>https://nomeq.github.io/draft-documentation/user-guide/workflows/</loc>
       </url>
 </urlset>

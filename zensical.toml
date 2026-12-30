@@ -1,7 +1,7 @@
 [project]
 docs_dir = "docs"
 site_dir = "site"
-site_url = "https://www.example.com/"
+site_url = "https://nomeq.github.io/draft-documentation/"
 site_name = "Network Analysis Tool"
 site_description = "Documentation for the Network Analysis Tool (NAT), a transit network analysis application."
 extra_javascript = [
